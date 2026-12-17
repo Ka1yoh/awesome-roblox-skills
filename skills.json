@@ -713,5 +713,27 @@
     "topics": "roblox agent-skills audio sound",
     "author": "dev-district",
     "category": "Audio & Sound"
+  },
+  {
+    "name": "dev-district/roblox-first-minute-retention",
+    "url": "https://github.com/dev-district/roblox-first-minute-retention",
+    "desc": "Roblox First Minute Retention by Dev District. Player retention, onboarding, and tutorial audit: tests the first minute like a new player on a phone, scores bounce risk with evidence, reports ranked fixes, and asks before changing anything.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-16",
+    "topics": "roblox retention onboarding",
+    "author": "dev-district",
+    "category": "Game Design & Growth"
+  },
+  {
+    "name": "dev-district/roblox-performance-optimizer",
+    "url": "https://github.com/dev-district/roblox-performance-optimizer",
+    "desc": "Roblox Performance Optimizer by Dev District. Lag and FPS fixing built from DevForum staff guidance: profile first, then fix draw calls, instance count, streaming, shadows, physics, remotes, scripts, and mobile memory with before and after numbers.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-16",
+    "topics": "roblox performance optimization",
+    "author": "dev-district",
+    "category": "Performance & Optimization"
   }
 ]

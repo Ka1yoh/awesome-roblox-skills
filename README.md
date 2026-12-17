@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**65 skills listed** · Updated 2026-12-16 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**67 skills listed** · Updated 2026-12-16 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 ## Contents
 
@@ -20,11 +20,12 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Blender & 3D Assets](#blender-3d-assets) (6)
 - [Animation](#animation) (4)
 - [Audio & Sound](#audio-sound) (1)
+- [Performance & Optimization](#performance-optimization) (1)
 - [Economy & Monetization](#economy-monetization) (3)
 - [Thumbnails & Icons](#thumbnails-icons) (2)
 - [Maps & Worlds](#maps-worlds) (1)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
-- [Game Design & Growth](#game-design-growth) (6)
+- [Game Design & Growth](#game-design-growth) (7)
 - [Studio & Luau](#studio-luau) (4)
 - [Submit a skill](#submit-a-skill)
 
@@ -89,6 +90,10 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 - [roblox-sound-engineer](https://github.com/dev-district/roblox-sound-engineer) by [@dev-district](https://github.com/dev-district): Roblox Sound Engineer by Dev District. Professional sound engineer skill for Roblox games with a full audio pass: ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.
 
+## Performance & Optimization
+
+- [roblox-performance-optimizer](https://github.com/dev-district/roblox-performance-optimizer) by [@dev-district](https://github.com/dev-district): Roblox Performance Optimizer by Dev District. Lag and FPS fixing built from DevForum staff guidance: profile first, then fix draw calls, instance count, streaming, shadows, physics, remotes, scripts, and mobile memory with before and after numbers.
+
 ## Economy & Monetization
 
 - [game-design-studio](https://github.com/SaifMHAlrefay/game-design-studio) by [@SaifMHAlrefay](https://github.com/SaifMHAlrefay): Claude Agent Skill: game design, game feel, economies and launch, with case studies and Roblox, Unreal 5, three.js and Godot practice
@@ -115,6 +120,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## Game Design & Growth
 
+- [roblox-first-minute-retention](https://github.com/dev-district/roblox-first-minute-retention) by [@dev-district](https://github.com/dev-district): Roblox First Minute Retention by Dev District. Player retention, onboarding, and tutorial audit: tests the first minute like a new player on a phone, scores bounce risk with evidence, reports ranked fixes, and asks before changing anything.
 - [game-scout](https://github.com/multiplayeragent/game-scout) by [@multiplayeragent](https://github.com/multiplayeragent): A Claude skill: research what players are playing on Steam, Roblox, mobile and web game sites, get complete game concepts, and your own research dashboard.
 - [roblox-growth-intelligence-agent](https://github.com/NexusDigitalStudioPK/roblox-growth-intelligence-agent) by [@NexusDigitalStudioPK](https://github.com/NexusDigitalStudioPK): Research-driven autonomous agent skill for Roblox game discovery, retention, analytics, experimentation, and sustainable growth.
 - [gamedev-skills](https://github.com/ramonvibe/gamedev-skills) by [@ramonvibe](https://github.com/ramonvibe): Skills de desenvolvimento de jogos para o Claude, para qualquer gênero e engine · Em desenvolvimento
