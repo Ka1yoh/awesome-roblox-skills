@@ -704,9 +704,9 @@
     "category": "Game Design & Growth"
   },
   {
-    "name": "dev-district/dev-district-sound-engineer",
-    "url": "https://github.com/dev-district/dev-district-sound-engineer",
-    "desc": "Professional sound engineer skill for Roblox games by Dev District. Full audio pass with ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.",
+    "name": "dev-district/roblox-sound-engineer",
+    "url": "https://github.com/dev-district/roblox-sound-engineer",
+    "desc": "Roblox Sound Engineer by Dev District. Professional sound engineer skill for Roblox games with a full audio pass: ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.",
     "stars": 0,
     "lang": "",
     "created": "2026-12-16",

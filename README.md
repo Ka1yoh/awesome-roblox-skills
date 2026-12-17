@@ -87,7 +87,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## Audio & Sound
 
-- [dev-district-sound-engineer](https://github.com/dev-district/dev-district-sound-engineer) by [@dev-district](https://github.com/dev-district): Professional sound engineer skill for Roblox games by Dev District. Full audio pass with ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.
+- [roblox-sound-engineer](https://github.com/dev-district/roblox-sound-engineer) by [@dev-district](https://github.com/dev-district): Roblox Sound Engineer by Dev District. Professional sound engineer skill for Roblox games with a full audio pass: ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.
 
 ## Economy & Monetization
 
