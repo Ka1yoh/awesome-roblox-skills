@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**67 skills listed** · Updated 2026-12-16 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**66 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 ## Contents
 
@@ -23,7 +23,6 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Performance & Optimization](#performance-optimization) (1)
 - [Economy & Monetization](#economy-monetization) (3)
 - [Thumbnails & Icons](#thumbnails-icons) (2)
-- [Maps & Worlds](#maps-worlds) (1)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
 - [Game Design & Growth](#game-design-growth) (7)
 - [Studio & Luau](#studio-luau) (4)
@@ -104,10 +103,6 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 - [virality-skills](https://github.com/Intelfy-Co/virality-skills) by [@Intelfy-Co](https://github.com/Intelfy-Co) ★578: Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
 - [robloxificator](https://github.com/humiditybusinessemail-prog/robloxificator) by [@humiditybusinessemail-prog](https://github.com/humiditybusinessemail-prog): Generate better roblox  Icon/thumbnails with my skill!
-
-## Maps & Worlds
-
-- [A-Roblox-Map-Critic-Designer-XianXia-style-skill-agent](https://github.com/VinhOnTop/A-Roblox-Map-Critic-Designer-XianXia-style-skill-agent) by [@VinhOnTop](https://github.com/VinhOnTop): Its for all :D
 
 ## MCP & Developer Tools
 
