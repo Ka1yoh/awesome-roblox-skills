@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**64 skills listed** · Updated 2026-12-16 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**65 skills listed** · Updated 2026-12-16 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 ## Contents
 
@@ -19,6 +19,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [VFX](#vfx) (1)
 - [Blender & 3D Assets](#blender-3d-assets) (6)
 - [Animation](#animation) (4)
+- [Audio & Sound](#audio-sound) (1)
 - [Economy & Monetization](#economy-monetization) (3)
 - [Thumbnails & Icons](#thumbnails-icons) (2)
 - [Maps & Worlds](#maps-worlds) (1)
@@ -83,6 +84,10 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [rxz-animation-critic](https://github.com/1nird/rxz-animation-critic) by [@1nird](https://github.com/1nird) ★1: Roblox animation critic: a Claude Code skill that reviews animations frame by frame, finds stiff movement, awkward poses, bad timing and unnatural transitions, then fixes the spec and re-reviews.
 - [roblox-animation-skill](https://github.com/fourietristan88-hash/roblox-animation-skill) by [@fourietristan88-hash](https://github.com/fourietristan88-hash) ★1: animation study skills for you AI to get a better understanding of smooth animation by studying nitendo, pixar animations
 - [muse-ai-animation-skill](https://github.com/riyenz30/muse-ai-animation-skill) by [@riyenz30](https://github.com/riyenz30): Muse AI Animation Skill: Roblox 3D, stickman toon 3D, horor pamali, explainer education.
+
+## Audio & Sound
+
+- [dev-district-sound-engineer](https://github.com/dev-district/dev-district-sound-engineer) by [@dev-district](https://github.com/dev-district): Professional sound engineer skill for Roblox games by Dev District. Full audio pass with ambience, positional spot sounds, and gameplay sounds matched to the scenery, sourced from the Roblox Creator Store audio library.
 
 ## Economy & Monetization
 
