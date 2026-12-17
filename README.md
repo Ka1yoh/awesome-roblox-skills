@@ -10,14 +10,14 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**66 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**70 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 ## Contents
 
-- [All-in-One Bundles](#all-in-one-bundles) (28)
+- [All-in-One Bundles](#all-in-one-bundles) (29)
 - [UI](#ui) (3)
 - [VFX](#vfx) (1)
-- [Blender & 3D Assets](#blender-3d-assets) (6)
+- [Blender & 3D Assets](#blender-3d-assets) (7)
 - [Animation](#animation) (4)
 - [Audio & Sound](#audio-sound) (1)
 - [Performance & Optimization](#performance-optimization) (1)
@@ -25,7 +25,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Thumbnails & Icons](#thumbnails-icons) (2)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
 - [Game Design & Growth](#game-design-growth) (7)
-- [Studio & Luau](#studio-luau) (4)
+- [Studio & Luau](#studio-luau) (6)
 - [Submit a skill](#submit-a-skill)
 
 ## All-in-One Bundles
@@ -36,6 +36,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Roblox-Studio-devs](https://github.com/alyacc246-dev/Roblox-Studio-devs) by [@alyacc246-dev](https://github.com/alyacc246-dev): i have made this skill to help roblox studio devs
 - [claude-skills-portfolio](https://github.com/anthonyhanba-boop/claude-skills-portfolio) by [@anthonyhanba-boop](https://github.com/anthonyhanba-boop): 71 Claude Code skills for building Roblox games: Luau systems, DataStore safety, exploit fuzzing, UI, VFX, worlds, Blender pipelines and animation.
 - [forroblocks](https://github.com/Ars-rein/forroblocks) by [@Ars-rein](https://github.com/Ars-rein): compiled skills for roblox
+- [rbxstack](https://github.com/awabelmahi/rbxstack) by [@awabelmahi](https://github.com/awabelmahi): 20 AI agent skills for Roblox development. Build Luau games, create Blender assets, automate Studio playtests, and review changes with before-and-after screenshots.
 - [roblox-sensei](https://github.com/AZ-sort/roblox-sensei) by [@AZ-sort](https://github.com/AZ-sort): A free Claude skill that knows how Roblox works today: scripting, UI, performance, multiplayer, ads and the Home page, with sources.
 - [nav-roblox-skill](https://github.com/bradnav3-lab/nav-roblox-skill) by [@bradnav3-lab](https://github.com/bradnav3-lab): Claude Code skill for building Roblox games
 - [game-studio-skills](https://github.com/crisarchuleta/game-studio-skills) by [@crisarchuleta](https://github.com/crisarchuleta): Game developer (Roblox, Unity, Unreal) and game 3D modeler (Blender) skills for Claude
@@ -74,6 +75,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [roblox-texture-gatherer](https://github.com/drilind1/roblox-texture-gatherer) by [@drilind1](https://github.com/drilind1): Claude Code skill: free CC0 textures from Poly Haven and ambientCG into Roblox Studio as MaterialVariants
 - [roblox-blender-devos](https://github.com/elina-rao/roblox-blender-devos) by [@elina-rao](https://github.com/elina-rao): Roblox x Blender Development OS: skills, standards, pipeline, template
 - [Roblox-Claude-Code-Kitbash-Method](https://github.com/IrisSwasgasher/Roblox-Claude-Code-Kitbash-Method) by [@IrisSwasgasher](https://github.com/IrisSwasgasher): 🧩 Stop getting boxy "box + cylinder" models from AI. A Claude Code skill that builds Roblox models matching your concept: a reusable parts kit, proportions before detail, one model at a time, and side-by-side checks against your reference. For turrets, weapons, vehicles, machines and props. Works with Roblox Studio or Blender.
+- [blender-dev-agents](https://github.com/NoxLoveYa/blender-dev-agents) by [@NoxLoveYa](https://github.com/NoxLoveYa): OpenCode/OpenChamber all-round Blender agent: teaches Blender or builds in it (Blender MCP or headless) in any style - low-poly, PS1/PS2, anime/toon, hand-painted, realistic, voxel - with 29 lazily loaded skills, a style lexicon per object type, and export to Godot, Roblox, Unity and Unreal
 - [roblox-studio-and-blender-skills](https://github.com/Philipp460/roblox-studio-and-blender-skills) by [@Philipp460](https://github.com/Philipp460): Portable Agent Skills for Roblox Studio game building and Blender sculpted asset workflows.
 - [blender-game-assets](https://github.com/SaifMHAlrefay/blender-game-assets) by [@SaifMHAlrefay](https://github.com/SaifMHAlrefay): Claude Agent Skill: game-ready Blender assets for Roblox, Unreal Engine 5 and web: topology, UVs, baking, PBR, AI-mesh clean-up, export settings
 - [roblox-asset-forge](https://github.com/Shinzzyak/roblox-asset-forge) by [@Shinzzyak](https://github.com/Shinzzyak): Agent skill: produce and judge low-poly Roblox assets without Studio - GLB audit, Blender renders on Colab T4, procedural prop kits
@@ -129,6 +131,8 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-](https://github.com/AxDev-Roblox/Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-) by [@AxDev-Roblox](https://github.com/AxDev-Roblox): Make your imagination to a REAL roblox game with some skills
 - [roblox-forge](https://github.com/flixy967-maker/roblox-forge) by [@flixy967-maker](https://github.com/flixy967-maker): Claude Code skill for building Roblox games end to end
 - [roblox-skills](https://github.com/kogical/roblox-skills) by [@kogical](https://github.com/kogical): Agent Skills for building Roblox games with Claude Code, Codex and Cursor, using current Luau and engine APIs.
+- [roblox-model-skill](https://github.com/lazyboy1234/roblox-model-skill) by [@lazyboy1234](https://github.com/lazyboy1234): Free Roblox Voxel-to-Pro AI Modeling Skill, 360-degree checklist, and Studio audit script
+- [roblox-studio-setup](https://github.com/michalolz/roblox-studio-setup) by [@michalolz](https://github.com/michalolz): Codex skill for setting up Roblox Studio on a Linux cloud desktop with Wine and verifying Studio MCP.
 
 ## Submit a skill
 

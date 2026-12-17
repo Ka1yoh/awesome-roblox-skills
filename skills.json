@@ -724,5 +724,49 @@
     "topics": "roblox performance optimization",
     "author": "dev-district",
     "category": "Performance & Optimization"
+  },
+  {
+    "name": "michalolz/roblox-studio-setup",
+    "url": "https://github.com/michalolz/roblox-studio-setup",
+    "desc": "Codex skill for setting up Roblox Studio on a Linux cloud desktop with Wine and verifying Studio MCP.",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-17",
+    "topics": "",
+    "author": "michalolz",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "NoxLoveYa/blender-dev-agents",
+    "url": "https://github.com/NoxLoveYa/blender-dev-agents",
+    "desc": "OpenCode/OpenChamber all-round Blender agent: teaches Blender or builds in it (Blender MCP or headless) in any style - low-poly, PS1/PS2, anime/toon, hand-painted, realistic, voxel - with 29 lazily loaded skills, a style lexicon per object type, and export to Godot, Roblox, Unity and Unreal",
+    "stars": 0,
+    "lang": "PowerShell",
+    "created": "2026-12-17",
+    "topics": "",
+    "author": "NoxLoveYa",
+    "category": "Blender & 3D Assets"
+  },
+  {
+    "name": "awabelmahi/rbxstack",
+    "url": "https://github.com/awabelmahi/rbxstack",
+    "desc": "20 AI agent skills for Roblox development. Build Luau games, create Blender assets, automate Studio playtests, and review changes with before-and-after screenshots.",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-17",
+    "topics": "agent-skills ai-agents blender game-development luau playtesting roblox roblox-studio rojo",
+    "author": "awabelmahi",
+    "category": "All-in-One Bundles"
+  },
+  {
+    "name": "lazyboy1234/roblox-model-skill",
+    "url": "https://github.com/lazyboy1234/roblox-model-skill",
+    "desc": "Free Roblox Voxel-to-Pro AI Modeling Skill, 360-degree checklist, and Studio audit script",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-16",
+    "topics": "",
+    "author": "lazyboy1234",
+    "category": "Studio & Luau"
   }
 ]
