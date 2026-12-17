@@ -12,6 +12,8 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 **70 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
+> **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
+
 ## Contents
 
 - [All-in-One Bundles](#all-in-one-bundles) (29)
@@ -136,7 +138,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## Submit a skill
 
-Open an issue or PR with the repo link, a one-line description, and which section it belongs in. Straight dev skills only. No story-Shorts/video generators, portfolios, or empty repos.
+Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn) with the repo link and a one-line description. Approved skills get listed with full credit. Straight dev skills only. No story-Shorts/video generators, portfolios, or empty repos.
 
 ## Credit & removal
 
