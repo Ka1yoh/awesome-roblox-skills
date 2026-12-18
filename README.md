@@ -10,14 +10,14 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**70 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**71 skills listed** · Updated 2026-12-18 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
 ## Contents
 
 - [All-in-One Bundles](#all-in-one-bundles) (29)
-- [UI](#ui) (3)
+- [UI](#ui) (4)
 - [VFX](#vfx) (1)
 - [Blender & 3D Assets](#blender-3d-assets) (7)
 - [Animation](#animation) (4)
@@ -65,6 +65,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 ## UI
 
 - [skill-roblox-improveyourux-ui](https://github.com/by-ascosn/skill-roblox-improveyourux-ui) by [@by-ascosn](https://github.com/by-ascosn): improve your UX/UI
+- [clermont-roblox-ui](https://github.com/ClermontPixelCo/clermont-roblox-ui) by [@ClermontPixelCo](https://github.com/ClermontPixelCo): Free AI-agent skill for building Roblox UI with Clermont Pixel Co. LITE assets (Cursor, Claude Code, Codex, etc.)
 - [izmarit-ultimate-ui](https://github.com/izmaritkaan/izmarit-ultimate-ui) by [@izmaritkaan](https://github.com/izmaritkaan): A Roblox UI skill for coding agents. Build menus, skin shops and combat HUDs with editable Luau, reference tools and two playable Studio demos.
 - [roblox-ui-skills](https://github.com/xSymbiose/roblox-ui-skills) by [@xSymbiose](https://github.com/xSymbiose): Optimize your Roblox UI. Skills that teach your AI agent what is not optimized, what to do instead, and the mistakes never to make
 

@@ -768,5 +768,16 @@
     "topics": "",
     "author": "lazyboy1234",
     "category": "Studio & Luau"
+  },
+  {
+    "name": "ClermontPixelCo/clermont-roblox-ui",
+    "url": "https://github.com/ClermontPixelCo/clermont-roblox-ui",
+    "desc": "Free AI-agent skill for building Roblox UI with Clermont Pixel Co. LITE assets (Cursor, Claude Code, Codex, etc.)",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-17",
+    "topics": "agent-skill claude-code cursor luau roblox roblox-studio ui-kit",
+    "author": "ClermontPixelCo",
+    "category": "UI"
   }
 ]
