@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**71 skills listed** · Updated 2026-12-18 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**72 skills listed** · Updated 2026-12-18 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
@@ -23,7 +23,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Animation](#animation) (4)
 - [Audio & Sound](#audio-sound) (1)
 - [Performance & Optimization](#performance-optimization) (1)
-- [Economy & Monetization](#economy-monetization) (3)
+- [Economy & Monetization](#economy-monetization) (4)
 - [Thumbnails & Icons](#thumbnails-icons) (2)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
 - [Game Design & Growth](#game-design-growth) (7)
@@ -100,6 +100,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## Economy & Monetization
 
+- [roblox-ai-prompts](https://github.com/Mankey/roblox-ai-prompts) by [@Mankey](https://github.com/Mankey): Roblox AI prompts and Build prompts for simulator systems. Egg hatching, pet inventory, trading, shop GUI, codes, daily rewards, rebirth with animation and sound specs.
 - [game-design-studio](https://github.com/SaifMHAlrefay/game-design-studio) by [@SaifMHAlrefay](https://github.com/SaifMHAlrefay): Claude Agent Skill: game design, game feel, economies and launch, with case studies and Roblox, Unreal 5, three.js and Godot practice
 - [roblox-economy-design](https://github.com/wedxvgt2/roblox-economy-design) by [@wedxvgt2](https://github.com/wedxvgt2): Claude Code and Codex skill that designs, simulates and checks Roblox game economies
 - [roblox-monetisation-liveops](https://github.com/wedxvgt2/roblox-monetisation-liveops) by [@wedxvgt2](https://github.com/wedxvgt2): Claude Code and Codex skill: what a Roblox game should sell, fair pricing, updates, events and analytics

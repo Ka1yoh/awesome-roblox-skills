@@ -779,5 +779,16 @@
     "topics": "agent-skill claude-code cursor luau roblox roblox-studio ui-kit",
     "author": "ClermontPixelCo",
     "category": "UI"
+  },
+  {
+    "name": "Mankey/roblox-ai-prompts",
+    "url": "https://github.com/Mankey/roblox-ai-prompts",
+    "desc": "Roblox AI prompts and Build prompts for simulator systems. Egg hatching, pet inventory, trading, shop GUI, codes, daily rewards, rebirth with animation and sound specs.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-18",
+    "topics": "roblox agent-skills claude-code luau roblox-studio ai-prompts simulator",
+    "author": "Mankey",
+    "category": "Economy & Monetization"
   }
 ]
