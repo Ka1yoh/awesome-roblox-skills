@@ -790,5 +790,104 @@
     "topics": "roblox agent-skills claude-code luau roblox-studio ai-prompts simulator",
     "author": "Mankey",
     "category": "Economy & Monetization"
+  },
+  {
+    "name": "6xvl/brancusi",
+    "url": "https://github.com/6xvl/brancusi",
+    "desc": "Skill for AI agents: clean 3D models in Blender for Roblox, Unity, Unreal, Godot and the web. One smooth mesh per thing, checked before you see it.",
+    "stars": 1,
+    "lang": "Python",
+    "created": "2026-12-19",
+    "topics": "",
+    "author": "6xvl",
+    "category": "Blender & 3D Assets"
+  },
+  {
+    "name": "voidzz696/roblox-prompt-vault",
+    "url": "https://github.com/voidzz696/roblox-prompt-vault",
+    "desc": "The Apex skill, a 16-section master prompt, and 54 discipline modules for Roblox game development. Numbers, not vibes.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-19",
+    "topics": "ai-agents art-direction game-art game-design game-development level-design luau prompt-engineering prompts roblox roblox-development roblox-studio ui-design vfx",
+    "author": "voidzz696",
+    "category": "Game Design & Growth"
+  },
+  {
+    "name": "Temicide/roblox-gfx-skill",
+    "url": "https://github.com/Temicide/roblox-gfx-skill",
+    "desc": "Agent skill: Roblox avatar GFX renders in Blender - cheat-to-camera posing, six looks (matte, cartoony, shiny, semi-realistic, realistic, toon). npx skills add Temicide/roblox-gfx-skill",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-19",
+    "topics": "agent-skills blender claude-code codex gfx roblox",
+    "author": "Temicide",
+    "category": "All-in-One Bundles"
+  },
+  {
+    "name": "tiannzcris/playcraft-skill",
+    "url": "https://github.com/tiannzcris/playcraft-skill",
+    "desc": "Free cross-AI game dev skill (Roblox/Luau, Godot, Unity, Web) with a 5-stage studio workflow, all-genre playbooks, anti-slop game feel & token-smart Critic Gate.",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "tiannzcris",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "Likecheese67/voxel-skills",
+    "url": "https://github.com/Likecheese67/voxel-skills",
+    "desc": "Claude Code skills for voxel creatures, weapons and objects for Roblox, with animations, VFX and SFX",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "Likecheese67",
+    "category": "VFX"
+  },
+  {
+    "name": "xanstomper/roblox-agent-pack",
+    "url": "https://github.com/xanstomper/roblox-agent-pack",
+    "desc": "Roblox agent pack: curated skills + Luau libraries for AI agents",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "xanstomper",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "Billiz1122/real-world-map-builder",
+    "url": "https://github.com/Billiz1122/real-world-map-builder",
+    "desc": "AI Agent Skill and Codex plugin for real-world 3D map generation. Build editable Blender scenes from OpenStreetMap and photos, export FBX for Roblox Studio.",
+    "stars": 1,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "Billiz1122",
+    "category": "Maps & Worlds"
+  },
+  {
+    "name": "donnkoe/roblox-place-analyst",
+    "url": "https://github.com/donnkoe/roblox-place-analyst",
+    "desc": "AI skill for Codex that analyzes Roblox experiences from URLs, screenshots and videos and generates structured game development reports.",
+    "stars": 1,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "donnkoe",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "PHUMWIWAT/roblox-3d-asset-skill",
+    "url": "https://github.com/PHUMWIWAT/roblox-3d-asset-skill",
+    "desc": "Agent skill that turns a text description into a Roblox-ready 3D asset built in Blender and checked against Roblox import limits.",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "PHUMWIWAT",
+    "category": "Blender & 3D Assets"
   }
 ]

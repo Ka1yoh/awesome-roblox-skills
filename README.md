@@ -10,24 +10,25 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**72 skills listed** · Updated 2026-12-18 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**81 skills listed** · Updated 2026-12-19 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
 ## Contents
 
-- [All-in-One Bundles](#all-in-one-bundles) (29)
+- [All-in-One Bundles](#all-in-one-bundles) (30)
 - [UI](#ui) (4)
-- [VFX](#vfx) (1)
-- [Blender & 3D Assets](#blender-3d-assets) (7)
+- [VFX](#vfx) (2)
+- [Blender & 3D Assets](#blender-3d-assets) (9)
 - [Animation](#animation) (4)
 - [Audio & Sound](#audio-sound) (1)
 - [Performance & Optimization](#performance-optimization) (1)
 - [Economy & Monetization](#economy-monetization) (4)
 - [Thumbnails & Icons](#thumbnails-icons) (2)
+- [Maps & Worlds](#maps-worlds) (1)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
-- [Game Design & Growth](#game-design-growth) (7)
-- [Studio & Luau](#studio-luau) (6)
+- [Game Design & Growth](#game-design-growth) (8)
+- [Studio & Luau](#studio-luau) (9)
 - [Submit a skill](#submit-a-skill)
 
 ## All-in-One Bundles
@@ -56,6 +57,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Roblox-Pro-Skills](https://github.com/rsyyd/Roblox-Pro-Skills) by [@rsyyd](https://github.com/rsyyd): Production-oriented Roblox development Agent Skill: Luau, architecture, security, data safety, UI/UX, maps, performance, testing, and Studio MCP workflows with verification gates. Integrated from three upstream projects, validated in live Studio.
 - [roblox-ai-dev-kit](https://github.com/stankfoo/roblox-ai-dev-kit) by [@stankfoo](https://github.com/stankfoo): Global Roblox Studio AI dev kit: 31 skills (Front-Page Craft + Studio Kit), Windows Studio MCP wrapper, and installers for Antigravity & OpenAI Codex CLI.
 - [roblox-agent-skills](https://github.com/studio-kits/roblox-agent-skills) by [@studio-kits](https://github.com/studio-kits): Your AI writes Roblox code. These 39 skills check it.
+- [roblox-gfx-skill](https://github.com/Temicide/roblox-gfx-skill) by [@Temicide](https://github.com/Temicide): Agent skill: Roblox avatar GFX renders in Blender - cheat-to-camera posing, six looks (matte, cartoony, shiny, semi-realistic, realistic, toon). npx skills add Temicide/roblox-gfx-skill
 - [roblox-skills](https://github.com/ThyZ0/roblox-skills) by [@ThyZ0](https://github.com/ThyZ0): Skill d'agent pour concevoir des jeux Roblox
 - [RoMaker](https://github.com/V02Pit124/RoMaker) by [@V02Pit124](https://github.com/V02Pit124): Make Roblox games with Claude: a desktop app with skills, a knowledge vault, models, VFX, animations and UI kits.
 - [Roblox-luau-studio-level-skillset](https://github.com/Winterthechosen/Roblox-luau-studio-level-skillset) by [@Winterthechosen](https://github.com/Winterthechosen): this is a skillset for Roblox luau scripts. not only does it teach the AI the basics of luau, it teaches it how to make the game like real professional human developers (the output still depends on what model you are using)
@@ -72,14 +74,17 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 ## VFX
 
 - [roblox-vfx-skills-grokED](https://github.com/aqui6615-oss/roblox-vfx-skills-grokED) by [@aqui6615-oss](https://github.com/aqui6615-oss) ★1: Agent skill for creating one Roblox VFX ability at a time. Install it from the v1 release.
+- [voxel-skills](https://github.com/Likecheese67/voxel-skills) by [@Likecheese67](https://github.com/Likecheese67): Claude Code skills for voxel creatures, weapons and objects for Roblox, with animations, VFX and SFX
 
 ## Blender & 3D Assets
 
+- [brancusi](https://github.com/6xvl/brancusi) by [@6xvl](https://github.com/6xvl) ★1: Skill for AI agents: clean 3D models in Blender for Roblox, Unity, Unreal, Godot and the web. One smooth mesh per thing, checked before you see it.
 - [roblox-texture-gatherer](https://github.com/drilind1/roblox-texture-gatherer) by [@drilind1](https://github.com/drilind1): Claude Code skill: free CC0 textures from Poly Haven and ambientCG into Roblox Studio as MaterialVariants
 - [roblox-blender-devos](https://github.com/elina-rao/roblox-blender-devos) by [@elina-rao](https://github.com/elina-rao): Roblox x Blender Development OS: skills, standards, pipeline, template
 - [Roblox-Claude-Code-Kitbash-Method](https://github.com/IrisSwasgasher/Roblox-Claude-Code-Kitbash-Method) by [@IrisSwasgasher](https://github.com/IrisSwasgasher): 🧩 Stop getting boxy "box + cylinder" models from AI. A Claude Code skill that builds Roblox models matching your concept: a reusable parts kit, proportions before detail, one model at a time, and side-by-side checks against your reference. For turrets, weapons, vehicles, machines and props. Works with Roblox Studio or Blender.
 - [blender-dev-agents](https://github.com/NoxLoveYa/blender-dev-agents) by [@NoxLoveYa](https://github.com/NoxLoveYa): OpenCode/OpenChamber all-round Blender agent: teaches Blender or builds in it (Blender MCP or headless) in any style - low-poly, PS1/PS2, anime/toon, hand-painted, realistic, voxel - with 29 lazily loaded skills, a style lexicon per object type, and export to Godot, Roblox, Unity and Unreal
 - [roblox-studio-and-blender-skills](https://github.com/Philipp460/roblox-studio-and-blender-skills) by [@Philipp460](https://github.com/Philipp460): Portable Agent Skills for Roblox Studio game building and Blender sculpted asset workflows.
+- [roblox-3d-asset-skill](https://github.com/PHUMWIWAT/roblox-3d-asset-skill) by [@PHUMWIWAT](https://github.com/PHUMWIWAT): Agent skill that turns a text description into a Roblox-ready 3D asset built in Blender and checked against Roblox import limits.
 - [blender-game-assets](https://github.com/SaifMHAlrefay/blender-game-assets) by [@SaifMHAlrefay](https://github.com/SaifMHAlrefay): Claude Agent Skill: game-ready Blender assets for Roblox, Unreal Engine 5 and web: topology, UVs, baking, PBR, AI-mesh clean-up, export settings
 - [roblox-asset-forge](https://github.com/Shinzzyak/roblox-asset-forge) by [@Shinzzyak](https://github.com/Shinzzyak): Agent skill: produce and judge low-poly Roblox assets without Studio - GLB audit, Blender renders on Colab T4, procedural prop kits
 
@@ -110,6 +115,10 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [virality-skills](https://github.com/Intelfy-Co/virality-skills) by [@Intelfy-Co](https://github.com/Intelfy-Co) ★578: Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
 - [robloxificator](https://github.com/humiditybusinessemail-prog/robloxificator) by [@humiditybusinessemail-prog](https://github.com/humiditybusinessemail-prog): Generate better roblox  Icon/thumbnails with my skill!
 
+## Maps & Worlds
+
+- [real-world-map-builder](https://github.com/Billiz1122/real-world-map-builder) by [@Billiz1122](https://github.com/Billiz1122) ★1: AI Agent Skill and Codex plugin for real-world 3D map generation. Build editable Blender scenes from OpenStreetMap and photos, export FBX for Roblox Studio.
+
 ## MCP & Developer Tools
 
 - [skill-roblox-devflow](https://github.com/JuandiSyahputro/skill-roblox-devflow) by [@JuandiSyahputro](https://github.com/JuandiSyahputro): Skill Roblox DevFlow pairs an AI agent skill with a Roblox Studio plugin for local and cloud setup, Team Create draft reviews, version notes, and developer changelogs.
@@ -125,18 +134,22 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [game-scout](https://github.com/multiplayeragent/game-scout) by [@multiplayeragent](https://github.com/multiplayeragent): A Claude skill: research what players are playing on Steam, Roblox, mobile and web game sites, get complete game concepts, and your own research dashboard.
 - [roblox-growth-intelligence-agent](https://github.com/NexusDigitalStudioPK/roblox-growth-intelligence-agent) by [@NexusDigitalStudioPK](https://github.com/NexusDigitalStudioPK): Research-driven autonomous agent skill for Roblox game discovery, retention, analytics, experimentation, and sustainable growth.
 - [gamedev-skills](https://github.com/ramonvibe/gamedev-skills) by [@ramonvibe](https://github.com/ramonvibe): Skills de desenvolvimento de jogos para o Claude, para qualquer gênero e engine · Em desenvolvimento
+- [roblox-prompt-vault](https://github.com/voidzz696/roblox-prompt-vault) by [@voidzz696](https://github.com/voidzz696): The Apex skill, a 16-section master prompt, and 54 discipline modules for Roblox game development. Numbers, not vibes.
 - [roblox-game-design](https://github.com/wedxvgt2/roblox-game-design) by [@wedxvgt2](https://github.com/wedxvgt2): Research Roblox games, pitch standalone concepts and plan a playable prototype. A game design skill for Codex and Claude Code.
 - [roblox-game-design-shared](https://github.com/XiaoJeanRen/roblox-game-design-shared) by [@XiaoJeanRen](https://github.com/XiaoJeanRen): Shared Roblox game design knowledge base and Claude skills
 - [roblox-ai-skills](https://github.com/xyu3032-commits/roblox-ai-skills) by [@xyu3032-commits](https://github.com/xyu3032-commits): 560 categorized AI skills for Roblox game development: Luau, Studio, Blender, gameplay, monetization, growth. For Claude, ChatGPT, Codex, Gemini and other AI assistants.
 
 ## Studio & Luau
 
+- [roblox-place-analyst](https://github.com/donnkoe/roblox-place-analyst) by [@donnkoe](https://github.com/donnkoe) ★1: AI skill for Codex that analyzes Roblox experiences from URLs, screenshots and videos and generates structured game development reports.
 - [Advanced-Ai-Tool-Skills-for-RobloxDev-Beta-](https://github.com/AxDev-Roblox/Advanced-Ai-Tool-Skills-for-RobloxDev-Beta-) by [@AxDev-Roblox](https://github.com/AxDev-Roblox): Make your imagination to a REAL roblox game with some skills
 - [Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-](https://github.com/AxDev-Roblox/Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-) by [@AxDev-Roblox](https://github.com/AxDev-Roblox): Make your imagination to a REAL roblox game with some skills
 - [roblox-forge](https://github.com/flixy967-maker/roblox-forge) by [@flixy967-maker](https://github.com/flixy967-maker): Claude Code skill for building Roblox games end to end
 - [roblox-skills](https://github.com/kogical/roblox-skills) by [@kogical](https://github.com/kogical): Agent Skills for building Roblox games with Claude Code, Codex and Cursor, using current Luau and engine APIs.
 - [roblox-model-skill](https://github.com/lazyboy1234/roblox-model-skill) by [@lazyboy1234](https://github.com/lazyboy1234): Free Roblox Voxel-to-Pro AI Modeling Skill, 360-degree checklist, and Studio audit script
 - [roblox-studio-setup](https://github.com/michalolz/roblox-studio-setup) by [@michalolz](https://github.com/michalolz): Codex skill for setting up Roblox Studio on a Linux cloud desktop with Wine and verifying Studio MCP.
+- [playcraft-skill](https://github.com/tiannzcris/playcraft-skill) by [@tiannzcris](https://github.com/tiannzcris): Free cross-AI game dev skill (Roblox/Luau, Godot, Unity, Web) with a 5-stage studio workflow, all-genre playbooks, anti-slop game feel & token-smart Critic Gate.
+- [roblox-agent-pack](https://github.com/xanstomper/roblox-agent-pack) by [@xanstomper](https://github.com/xanstomper): Roblox agent pack: curated skills + Luau libraries for AI agents
 
 ## Submit a skill
 
