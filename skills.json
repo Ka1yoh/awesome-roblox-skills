@@ -889,5 +889,71 @@
     "topics": "",
     "author": "PHUMWIWAT",
     "category": "Blender & 3D Assets"
+  },
+  {
+    "name": "sinbad1324/claude-3d-creature-pipeline",
+    "url": "https://github.com/sinbad1324/claude-3d-creature-pipeline",
+    "desc": "Claude Code skill: photo to rigged, animated 3D creature locally (Hunyuan3D 2.1 + Blender), Roblox export and playable web page",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-20",
+    "topics": "",
+    "author": "sinbad1324",
+    "category": "Blender & 3D Assets"
+  },
+  {
+    "name": "guus6457/roblox-game-feel",
+    "url": "https://github.com/guus6457/roblox-game-feel",
+    "desc": "Roblox Game Feel is an AI agent skill for reviewing Luau in Roblox Studio. Improve hit feedback, camera shake, UI animation, sound cues, and accessibility.",
+    "stars": 3,
+    "lang": "",
+    "created": "2026-12-20",
+    "topics": "agent-skills ai-agents camera-shake game-accessibility game-design game-development game-feel luau roblox roblox-studio ui-animation",
+    "author": "guus6457",
+    "category": "Game Design & Growth"
+  },
+  {
+    "name": "TheMadCrowOficial/roblox-blender-animation",
+    "url": "https://github.com/TheMadCrowOficial/roblox-blender-animation",
+    "desc": "Agent skill (Claude Code) to animate Roblox characters (R6) in Blender headless, check loops and clipping, preview, and export .rbxanim to Roblox Studio.",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "TheMadCrowOficial",
+    "category": "Animation"
+  },
+  {
+    "name": "SnepCnep/clauderoblox",
+    "url": "https://github.com/SnepCnep/clauderoblox",
+    "desc": "Claude plugin for Roblox (Luau) development: skills, agents, lint hook and API checks against the real Roblox API dump. Works with Rojo, Studio Script Sync and Studio.",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "SnepCnep",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "matpatz/Luauify",
+    "url": "https://github.com/matpatz/Luauify",
+    "desc": "Roblox Studio plugin for Gui2Lua and lua2gui, convert UI to Luau and back, with AI agent skills and docs for AI-generated interfaces.",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "matpatz",
+    "category": "UI"
+  },
+  {
+    "name": "pablopr3/plantilla-juego-roblox",
+    "url": "https://github.com/pablopr3/plantilla-juego-roblox",
+    "desc": "Roblox game template with Rojo: agent rules, skills, tests and CI",
+    "stars": 0,
+    "lang": "",
+    "created": "",
+    "topics": "",
+    "author": "pablopr3",
+    "category": "Studio & Luau"
   }
 ]
