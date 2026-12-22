@@ -10,14 +10,14 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**100 skills listed** · Updated 2026-12-22 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**101 skills listed** · Updated 2026-12-22 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
 ## Contents
 
 - [All-in-One Bundles](#all-in-one-bundles) (31)
-- [UI](#ui) (8)
+- [UI](#ui) (9)
 - [VFX](#vfx) (4)
 - [Blender & 3D Assets](#blender-3d-assets) (10)
 - [Animation](#animation) (5)
@@ -73,7 +73,8 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [clermont-roblox-ui](https://github.com/ClermontPixelCo/clermont-roblox-ui) by [@ClermontPixelCo](https://github.com/ClermontPixelCo): Free AI-agent skill for building Roblox UI with Clermont Pixel Co. LITE assets (Cursor, Claude Code, Codex, etc.)
 - [izmarit-ultimate-ui](https://github.com/izmaritkaan/izmarit-ultimate-ui) by [@izmaritkaan](https://github.com/izmaritkaan): A Roblox UI skill for coding agents. Build menus, skin shops and combat HUDs with editable Luau, reference tools and two playable Studio demos.
 - [Luauify](https://github.com/matpatz/Luauify) by [@matpatz](https://github.com/matpatz): Roblox Studio plugin for Gui2Lua and lua2gui, convert UI to Luau and back, with AI agent skills and docs for AI-generated interfaces.
-- [RUS](https://github.com/thecoolersyn/RUS) by [@thecoolersyn](https://github.com/thecoolersyn): RUS / Roblox Ui Skills to guide LLM on building UI inside Roblox.
+- [hand-drawn-game-ui](https://github.com/Mankey/hand-drawn-game-ui) by [@Mankey](https://github.com/Mankey): Hand-drawn game UI skill for AI agents — ink-style HUDs, shops and screens, ported to Roblox as real GuiObjects with InkUi.luau.
+-  [RUS](https://github.com/thecoolersyn/RUS) by [@thecoolersyn](https://github.com/thecoolersyn): RUS / Roblox Ui Skills to guide LLM on building UI inside Roblox.
 - [roblox-ui-skills](https://github.com/xSymbiose/roblox-ui-skills) by [@xSymbiose](https://github.com/xSymbiose): Optimize your Roblox UI. Skills that teach your AI agent what is not optimized, what to do instead, and the mistakes never to make
 
 ## VFX
