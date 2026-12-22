@@ -1,5 +1,16 @@
 [
   {
+    "name": "Mankey/hand-drawn-game-ui",
+    "url": "https://github.com/Mankey/hand-drawn-game-ui",
+    "desc": "Hand-drawn game UI skill for AI agents — ink-style HUDs, shops and screens, ported to Roblox as real GuiObjects with InkUi.luau.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "Mankey",
+    "category": "UI"
+  },
+  {
     "name": "aqui6615-oss/roblox-vfx-skills-grokED",
     "url": "https://github.com/aqui6615-oss/roblox-vfx-skills-grokED",
     "desc": "Agent skill for creating one Roblox VFX ability at a time. Install it from the v1 release.",
