@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**99 skills listed** · Updated 2026-12-22 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**100 skills listed** · Updated 2026-12-22 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
@@ -28,7 +28,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [Maps & Worlds](#maps-worlds) (1)
 - [MCP & Developer Tools](#mcp-developer-tools) (6)
 - [Game Design & Growth](#game-design-growth) (9)
-- [Studio & Luau](#studio-luau) (17)
+- [Studio & Luau](#studio-luau) (18)
 - [Submit a skill](#submit-a-skill)
 
 ## All-in-One Bundles
@@ -157,6 +157,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 - [game-prototype](https://github.com/AloneBiNgu/game-prototype) by [@AloneBiNgu](https://github.com/AloneBiNgu): Claude Code skill: from a one-line idea to a playable Roblox prototype, on Windows and macOS
 - [Advanced-Ai-Tool-Skills-for-RobloxDev-Beta-](https://github.com/AxDev-Roblox/Advanced-Ai-Tool-Skills-for-RobloxDev-Beta-) by [@AxDev-Roblox](https://github.com/AxDev-Roblox): Make your imagination to a REAL roblox game with some skills
 - [Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-](https://github.com/AxDev-Roblox/Advanced-Ai-Tool-Skills-for-RobloxDev-BetaTest-) by [@AxDev-Roblox](https://github.com/AxDev-Roblox): Make your imagination to a REAL roblox game with some skills
+- [roblox-z-fighting-check](https://github.com/dev-district/roblox-z-fighting-check) by [@dev-district](https://github.com/dev-district): AI agent skill that quadruple-checks every model in a Roblox map for Z-fighting: geometry scan, visual sweep, distance stress, fix and re-verify.
 - [roblox-forge](https://github.com/flixy967-maker/roblox-forge) by [@flixy967-maker](https://github.com/flixy967-maker): Claude Code skill for building Roblox games end to end
 - [roblox-skills](https://github.com/kogical/roblox-skills) by [@kogical](https://github.com/kogical): Agent Skills for building Roblox games with Claude Code, Codex and Cursor, using current Luau and engine APIs.
 - [roblox-model-skill](https://github.com/lazyboy1234/roblox-model-skill) by [@lazyboy1234](https://github.com/lazyboy1234): Free Roblox Voxel-to-Pro AI Modeling Skill, 360-degree checklist, and Studio audit script

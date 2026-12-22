@@ -1087,5 +1087,16 @@
     "topics": "",
     "author": "AlterioProductions",
     "category": "UI"
+  },
+  {
+    "name": "dev-district/roblox-z-fighting-check",
+    "url": "https://github.com/dev-district/roblox-z-fighting-check",
+    "desc": "AI agent skill that quadruple-checks every model in a Roblox map for Z-fighting: geometry scan, visual sweep, distance stress, fix and re-verify.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "dev-district",
+    "category": "Studio & Luau"
   }
 ]
