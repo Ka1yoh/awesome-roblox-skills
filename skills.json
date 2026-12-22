@@ -1054,5 +1054,38 @@
     "topics": "",
     "author": "mickeyshamah00-design",
     "category": "Studio & Luau"
+  },
+  {
+    "name": "xsply00/roblox-anime-studio",
+    "url": "https://github.com/xsply00/roblox-anime-studio",
+    "desc": "Claude Code marketplace with 14 Roblox skills for anime sword combat, R6 animation, VFX, worldbuilding and playtesting.",
+    "stars": 1,
+    "lang": "Python",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "xsply00",
+    "category": "VFX"
+  },
+  {
+    "name": "6xvl/giacometti",
+    "url": "https://github.com/6xvl/giacometti",
+    "desc": "Skill for AI agents: work in headless Roblox Studio without loading its whole tool list. Reads only what's asked, edits scripts as local files, and photographs a model from every side.",
+    "stars": 1,
+    "lang": "JavaScript",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "6xvl",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "AlterioProductions/alterio-roblox-kit",
+    "url": "https://github.com/AlterioProductions/alterio-roblox-kit",
+    "desc": "Prompts, checklists, a phone UI checker and Claude Code skills for making Roblox games with AI. Source-available: free to use in your games, no sharing or selling the files.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "AlterioProductions",
+    "category": "UI"
   }
 ]
