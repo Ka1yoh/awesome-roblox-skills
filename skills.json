@@ -955,5 +955,104 @@
     "topics": "",
     "author": "pablopr3",
     "category": "Studio & Luau"
+  },
+  {
+    "name": "nikkoram2/Roblox-Dev-Slang-to-Speech-Converter",
+    "url": "https://github.com/nikkoram2/Roblox-Dev-Slang-to-Speech-Converter",
+    "desc": "Claude skill that turns casual Roblox game notes and slang into build-ready Studio specs, with client/server split, tunable timings and exploit checks.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "nikkoram2",
+    "category": "All-in-One Bundles"
+  },
+  {
+    "name": "adamyanagar9-lab/Medieval-World-Development-Kit",
+    "url": "https://github.com/adamyanagar9-lab/Medieval-World-Development-Kit",
+    "desc": "Reusable Roblox medieval fantasy development kit: agent skills, licensed asset catalog, Luau systems, world-building standards, and QA workflows.",
+    "stars": 0,
+    "lang": "Shell",
+    "created": "2026-12-21",
+    "topics": "",
+    "author": "adamyanagar9-lab",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "ax3l0817/luau-movement-combat-skills",
+    "url": "https://github.com/ax3l0817/luau-movement-combat-skills",
+    "desc": "MIT-licensed Agent Skills for ChatGPT, OpenAI Codex, and coding agents covering Roblox Luau movement/combat script audits (server validation, interrupts, cleanup) plus Blender-to-Studio workflows for beveled multi-part 3D models, three-phase anime-fight animations, parkour motion, and layered anime VFX.",
+    "stars": 0,
+    "lang": "",
+    "created": "2026-12-20",
+    "topics": "",
+    "author": "ax3l0817",
+    "category": "VFX"
+  },
+  {
+    "name": "AloneBiNgu/game-prototype",
+    "url": "https://github.com/AloneBiNgu/game-prototype",
+    "desc": "Claude Code skill: from a one-line idea to a playable Roblox prototype, on Windows and macOS",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-21",
+    "topics": "",
+    "author": "AloneBiNgu",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "akatsukichicken685-cell/roblox-game-maker-v1",
+    "url": "https://github.com/akatsukichicken685-cell/roblox-game-maker-v1",
+    "desc": "Roblox game maker skill for Claude, from idea to launch. Pipeline + studify + UI + VFX in one.",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-21",
+    "topics": "",
+    "author": "akatsukichicken685-cell",
+    "category": "UI"
+  },
+  {
+    "name": "MMoreira9451/roblox-game-lab",
+    "url": "https://github.com/MMoreira9451/roblox-game-lab",
+    "desc": "Skill de Codex para crear, probar y mejorar juegos de Roblox",
+    "stars": 0,
+    "lang": "Python",
+    "created": "2026-12-20",
+    "topics": "",
+    "author": "MMoreira9451",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "thecoolersyn/RUS",
+    "url": "https://github.com/thecoolersyn/RUS",
+    "desc": "RUS / Roblox Ui Skills to guide LLM on building UI inside Roblox.",
+    "stars": 0,
+    "lang": "Lua",
+    "created": "2026-12-21",
+    "topics": "",
+    "author": "thecoolersyn",
+    "category": "UI"
+  },
+  {
+    "name": "thecoolersyn/RVS",
+    "url": "https://github.com/thecoolersyn/RVS",
+    "desc": "RVS / Roblox Visuals Skills to guide LLM on building roblox visuals.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-21",
+    "topics": "",
+    "author": "thecoolersyn",
+    "category": "Studio & Luau"
+  },
+  {
+    "name": "mickeyshamah00-design/Roblox-Obby-builder",
+    "url": "https://github.com/mickeyshamah00-design/Roblox-Obby-builder",
+    "desc": "A skill that turns a simple idea into a playable Roblox obby. Describe the theme you want, and Claude designs the course, builds it directly in Roblox Studio, tests it, and explains how to make it your own. Made for beginners, with no coding needed.",
+    "stars": 0,
+    "lang": "Luau",
+    "created": "2026-12-22",
+    "topics": "",
+    "author": "mickeyshamah00-design",
+    "category": "Studio & Luau"
   }
 ]
